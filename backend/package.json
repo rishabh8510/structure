@@ -14,6 +14,7 @@
     "studio": "prisma studio"
   },
   "dependencies": {
+    "@aws-sdk/client-ec2": "^3.1045.0",
     "@prisma/client": "^5.14.0",
     "bcryptjs": "^2.4.3",
     "compression": "^1.7.4",
